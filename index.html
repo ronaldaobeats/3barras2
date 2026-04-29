@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funil de Lançamento — Sítio 3 Barras</title>
+    <meta name="description" content="Estratégia completa de lançamento — segmentação, e-mails prontos, WhatsApp, stories e checklist.">
+    <meta property="og:title" content="Funil de Lançamento — Sítio 3 Barras">
+    <meta property="og:description" content="Segmentação · E-mails prontos · Stories · Checklist">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@200;300;400;500;600&family=Space+Mono:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div id="prog"></div>
+
+<nav class="nav" id="nav">
+    <a href="#top" class="nav-brand">
+        <span class="nav-logo">Sítio 3 Barras</span>
+        <span class="nav-sub">Funil de Lançamento</span>
+    </a>
+    <div class="nav-actions">
+        <button class="nav-btn" title="Compartilhar" onclick="doShare()" aria-label="Compartilhar">⤴</button>
+        <button class="nav-btn" onclick="window.print()" title="Salvar PDF" aria-label="Salvar PDF">↓</button>
+    </div>
+</nav>
+
+<nav class="side-nav" id="sideNav" aria-label="Navegação rápida">
+    <a href="#funnel" class="side-dot" data-section="funnel"><span class="side-dot-label">Funil</span></a>
+    <a href="#parte1" class="side-dot" data-section="parte1"><span class="side-dot-label">7 dias</span></a>
+    <a href="#parte2" class="side-dot" data-section="parte2"><span class="side-dot-label">Segmentação</span></a>
+    <a href="#parte3" class="side-dot" data-section="parte3"><span class="side-dot-label">E-mails</span></a>
+    <a href="#parte4" class="side-dot" data-section="parte4"><span class="side-dot-label">WhatsApp</span></a>
+    <a href="#parte5" class="side-dot" data-section="parte5"><span class="side-dot-label">Stories</span></a>
+    <a href="#parte6" class="side-dot" data-section="parte6"><span class="side-dot-label">Checklist</span></a>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="top">
+    <div class="hero-bg">
+        <img src="https://i.imgur.com/IRcuo25.gif" alt="Café especial" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero-body">
+        <div class="hero-kicker">Simonésia · Matas de Minas · 87 pts SCA</div>
+        <h1>
+            <span class="h1-line"><span class="h1-inner">Funil de</span></span>
+            <span class="h1-line"><span class="h1-inner"><em>Lançamento</em></span></span>
+        </h1>
+        <div class="hero-notes">Estratégia completa + execução prática<br>em 7 dias.</div>
+        <div class="hero-tags">
+            <span>Segmentação</span><span class="dot"></span>
+            <span>E-mails prontos</span><span class="dot"></span>
+            <span>Stories</span><span class="dot"></span>
+            <span>Checklist</span>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat"><div class="num"><em>7</em></div><div class="label">dias</div></div>
+            <div class="hero-stat"><div class="num">4</div><div class="label">segmentos</div></div>
+            <div class="hero-stat"><div class="num">8</div><div class="label">e-mails</div></div>
+        </div>
+    </div>
+    <div class="hero-scroll"><span>Role para baixo</span><div class="scroll-tick"></div></div>
+</section>
+
+<!-- ═══ INTRO + TABLE OF CONTENTS ═══ -->
+<section class="section">
+    <div class="wrap">
+        <span class="label r">Visão geral</span>
+        <h2 class="r">Como esse <em>guia</em> funciona</h2>
+        <p class="prose r">Este é um plano operacional. Cada parte entrega um pedaço pronto para uso. Siga em ordem ou pule para a parte que precisa.</p>
+
+        <div class="intro-metrics r d1">
+            <div class="intro-metric"><div class="intro-metric-num"><em>40</em>%+</div><div class="intro-metric-label">Abertura de e-mail</div></div>
+            <div class="intro-metric"><div class="intro-metric-num">15%+</div><div class="intro-metric-label">Cliques (CTR)</div></div>
+            <div class="intro-metric"><div class="intro-metric-num"><em>12</em>—18%</div><div class="intro-metric-label">Conversão final</div></div>
+        </div>
+
+        <ul class="toc r d2">
+            <li class="toc-item">
+                <a href="#funnel">
+                    <span class="toc-num">01</span>
+                    <span class="toc-text">
+                        <span class="toc-title">O <em>Funil</em></span>
+                        <span class="toc-desc">7 dias · 4 estágios · visão macro</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte1">
+                    <span class="toc-num">02</span>
+                    <span class="toc-text">
+                        <span class="toc-title">Funil em <em>7 dias</em></span>
+                        <span class="toc-desc">Cronograma · e-mail + whatsapp + stories</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte2">
+                    <span class="toc-num">03</span>
+                    <span class="toc-text">
+                        <span class="toc-title">Segmentação <em>detalhada</em></span>
+                        <span class="toc-desc">4 perfis · linguagem · conversão esperada</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte3">
+                    <span class="toc-num">04</span>
+                    <span class="toc-text">
+                        <span class="toc-title">E-mails <em>prontos</em></span>
+                        <span class="toc-desc">8 e-mails · copiar e colar</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte4">
+                    <span class="toc-num">05</span>
+                    <span class="toc-text">
+                        <span class="toc-title">Mensagens de <em>WhatsApp</em></span>
+                        <span class="toc-desc">5 mensagens · dias 1, 3, 5, 7, 8</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte5">
+                    <span class="toc-num">06</span>
+                    <span class="toc-text">
+                        <span class="toc-title">Sequência de <em>Stories</em></span>
+                        <span class="toc-desc">4 dias · 11 stories · stickers de ação</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+            <li class="toc-item">
+                <a href="#parte6">
+                    <span class="toc-num">07</span>
+                    <span class="toc-text">
+                        <span class="toc-title">Checklist de <em>execução</em></span>
+                        <span class="toc-desc">Produto · e-mails · whatsapp · stories · metas</span>
+                    </span>
+                    <span class="toc-arrow">→</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ═══ MASTER FUNNEL ═══ -->
+<section class="master-funnel" id="funnel">
+    <div class="wrap">
+        <span class="label r">O Funil</span>
+        <h2 class="r">7 dias, <em>4 estágios</em>, 1 venda</h2>
+        <p class="prose r" style="max-width:580px;">Do primeiro toque até a conversão. Cada estágio tem seu objetivo, seu canal e sua mensagem.</p>
+        <div class="funnel-svg-wrap r d2">
+            <svg class="funnel-svg" viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                    <linearGradient id="funGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B8924A" stop-opacity="0.95"/><stop offset="100%" stop-color="#6F4E37" stop-opacity="0.65"/></linearGradient>
+                    <linearGradient id="funStroke" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B8924A"/><stop offset="100%" stop-color="#C8553D"/></linearGradient>
+                    <filter id="funBlur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+                </defs>
+                <ellipse cx="360" cy="230" rx="280" ry="180" fill="#B8924A" opacity="0.06" filter="url(#funBlur)"/>
+                <line x1="60" y1="100" x2="660" y2="100" stroke="rgba(255,255,255,0.06)"/><line x1="60" y1="200" x2="660" y2="200" stroke="rgba(255,255,255,0.06)"/><line x1="60" y1="300" x2="660" y2="300" stroke="rgba(255,255,255,0.06)"/><line x1="60" y1="400" x2="660" y2="400" stroke="rgba(255,255,255,0.06)"/>
+                <path class="fun-shape" d="M 80 60 L 640 60 L 540 200 L 460 300 L 410 400 L 310 400 L 260 300 L 180 200 Z" fill="url(#funGrad)" stroke="url(#funStroke)" stroke-width="1.5" opacity="0"/>
+                <circle class="fun-particle" cx="360" cy="80" r="2.5" fill="#B8924A" opacity="0"/><circle class="fun-particle p2" cx="320" cy="80" r="2" fill="#fff" opacity="0"/><circle class="fun-particle p3" cx="400" cy="80" r="2" fill="#fff" opacity="0"/>
+                <g>
+                    <text x="60" y="84" font-family="Space Mono" font-size="10" fill="#B8924A" letter-spacing="2">DIAS 1—2</text><text x="60" y="108" font-family="Instrument Serif" font-size="22" fill="#FAFAF8" font-style="italic">Awareness</text><text x="540" y="84" font-family="Space Mono" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="2" text-anchor="end">100%</text>
+                    <text x="60" y="184" font-family="Space Mono" font-size="10" fill="#B8924A" letter-spacing="2">DIAS 3—4</text><text x="60" y="208" font-family="Instrument Serif" font-size="22" fill="#FAFAF8" font-style="italic">Curiosidade</text><text x="540" y="184" font-family="Space Mono" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="2" text-anchor="end">~60%</text>
+                    <text x="60" y="284" font-family="Space Mono" font-size="10" fill="#B8924A" letter-spacing="2">DIAS 5—6</text><text x="60" y="308" font-family="Instrument Serif" font-size="22" fill="#FAFAF8" font-style="italic">Consideração</text><text x="540" y="284" font-family="Space Mono" font-size="9" fill="rgba(255,255,255,0.4)" letter-spacing="2" text-anchor="end">~30%</text>
+                    <text x="60" y="384" font-family="Space Mono" font-size="10" fill="#C8553D" letter-spacing="2">DIAS 7—8</text><text x="60" y="408" font-family="Instrument Serif" font-size="22" fill="#FAFAF8" font-style="italic">Conversão</text><text x="540" y="384" font-family="Space Mono" font-size="9" fill="#C8553D" letter-spacing="2" text-anchor="end">12—18%</text>
+                </g>
+            </svg>
+        </div>
+        <div class="funnel-stages r d3">
+            <div class="funnel-stage"><div class="funnel-stage-num">01</div><div class="funnel-stage-day">Dias 1—2</div><div class="funnel-stage-title">Awareness e autoridade<small>E-mail 1 (3 versões) + WhatsApp + Stories</small></div><div class="funnel-stage-pct">100%</div></div>
+            <div class="funnel-stage"><div class="funnel-stage-num">02</div><div class="funnel-stage-day">Dias 3—4</div><div class="funnel-stage-title">Origem da parceria<small>E-mail 2 + WhatsApp + pausa nos stories</small></div><div class="funnel-stage-pct">~60%</div></div>
+            <div class="funnel-stage"><div class="funnel-stage-num">03</div><div class="funnel-stage-day">Dias 5—6</div><div class="funnel-stage-title">Prova social + sensorial<small>E-mail 3 + WhatsApp + sessão final de stories</small></div><div class="funnel-stage-pct">~30%</div></div>
+            <div class="funnel-stage"><div class="funnel-stage-num">04</div><div class="funnel-stage-day">Dias 7—8</div><div class="funnel-stage-title">Abertura + urgência<small>E-mail 4 + 4B + WhatsApp — link direto</small></div><div class="funnel-stage-pct">12—18%</div></div>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://i.imgur.com/RehaKy4.jpeg" alt="Cerejas de café" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"Tudo começou com uma saca. Um gesto do Horácio, num leilão em Minas."</p><p class="img-divider-meta">Sítio 3 Barras<br>Lote anual</p></div></div>
+
+<!-- ═══ PARTE 1 ═══ -->
+<section class="section section-light" id="parte1">
+    <div class="wrap">
+        <span class="label r">Parte 1</span>
+        <h2 class="r">Funil em <em>7 dias</em></h2>
+        <p class="prose r">E-mail + WhatsApp + Stories coordenados. Cada canal reforça o outro.</p>
+        <div class="timeline">
+            <div class="timeline-item r">
+                <div class="timeline-day">Dias 1 e 2</div>
+                <div class="timeline-title">Awareness e <em>autoridade</em></div>
+                <div class="timeline-content">
+                    <div class="timeline-content-label">E-mail 1</div>
+                    <ul><li>Conteúdo sobre Georgia e a história do café</li><li>Pontuação SCA: 87 pontos · Altitude: 1.050 m</li></ul>
+                    <div class="timeline-channel-sep"><span>WhatsApp</span></div>
+                    <div class="timeline-whatsapp">
+                        <div class="timeline-whatsapp-label">WhatsApp 1</div>
+                        <p>Oi, [NOME]
+
+A gente acabou de enviar um e-mail diferente.
+
+Não é sobre um café qualquer.
+
+É sobre como alguns cafés são encontrados.
+
+A história da Georgia já está lá.
+
+Depois me conta o que achou.</p>
+                    </div>
+                    <div class="timeline-channel-sep"><span>Stories</span></div>
+                    <div class="timeline-stories">
+                        <div class="timeline-stories-label">Stories · Dia 1 — 5 stories</div>
+                        <div class="timeline-stories-grid">
+                            <div class="timeline-story-chip"><span class="timeline-story-num">1</span><span>Nem todo café é escolhido. Alguns são encontrados.</span></div>
+                            <div class="timeline-story-chip"><span class="timeline-story-num">2</span><span>Nem todo processo é visível. — Viagens. Provas. Conversas.</span></div>
+                            <div class="timeline-story-chip"><span class="timeline-story-num">3</span><span>A maioria passa. Alguns ficam.</span></div>
+                            <div class="timeline-story-chip"><span class="timeline-story-num">4</span><span>Esse ficou.</span></div>
+                            <div class="timeline-story-chip timeline-story-chip--action"><span class="timeline-story-num">5</span><span>A história já começou. A lista abre antes.</span><span class="timeline-story-sticker">↗ Entrar na lista</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item r">
+                <div class="timeline-day">Dia 2</div>
+                <div class="timeline-title">Reforço <em>sutil</em></div>
+                <div class="timeline-content">
+                    <div class="timeline-content-label">Sem e-mail · sem WhatsApp</div>
+                    <p class="timeline-content-note">Apenas um story simples para manter o ritmo sem saturar.</p>
+                    <div class="timeline-stories">
+                        <div class="timeline-stories-label">Stories · Dia 2 — 1 story</div>
+                        <div class="timeline-stories-grid">
+                            <div class="timeline-story-chip timeline-story-chip--action"><span class="timeline-story-num">1</span><span>Um lançamento chegando. Pequeno. Não volta. A lista já abriu.</span><span class="timeline-story-sticker">↗ Entrar</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item r">
+                <div class="timeline-day">Dias 3 e 4</div>
+                <div class="timeline-title">Origem da <em>parceria</em></div>
+                <div class="timeline-content">
+                    <div class="timeline-content-label">E-mail 2</div>
+                    <ul><li>Leilão e a saca que o Horácio entregou de presente</li><li>Lista de prioridade aberta — clientes antigos primeiro</li></ul>
+                    <div class="timeline-channel-sep"><span>WhatsApp</span></div>
+                    <div class="timeline-whatsapp">
+                        <div class="timeline-whatsapp-label">WhatsApp 2</div>
+                        <p>Oi, [NOME]
+
+Saiu a continuação.
+
+A primeira vez que provamos o Sítio 3 Barras foi de graça. Literalmente.
+
+Está tudo no e-mail de hoje.
+
+—
+
+A lista começa a se formar agora.
+Quem acompanha, entra primeiro.</p>
+                    </div>
+                    <div class="timeline-channel-sep"><span>Stories</span></div>
+                    <div class="timeline-stories">
+                        <div class="timeline-stories-label">Stories · Dias 3 e 4 — Pausa</div>
+                        <div class="timeline-stories-grid">
+                            <div class="timeline-story-chip timeline-story-chip--pause"><span class="timeline-story-num">—</span><span>Sem stories. O silêncio faz parte da construção de desejo.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item r">
+                <div class="timeline-day">Dia 5</div>
+                <div class="timeline-title">Prova social e <em>sensorial</em></div>
+                <div class="timeline-content">
+                    <div class="timeline-content-label">E-mail 3</div>
+                    <ul><li>143 clientes, maioria voltou</li><li>Perfil sensorial: aroma, corpo, acidez, finalização</li></ul>
+                    <div class="timeline-channel-sep"><span>WhatsApp</span></div>
+                    <div class="timeline-whatsapp">
+                        <div class="timeline-whatsapp-label">WhatsApp 3</div>
+                        <p>Oi, [NOME]
+
+Antes de abrir, algumas pessoas já provaram esse café.
+
+A maioria voltou.
+
+—
+
+Chocolate, amendoim torrado, leve floral.
+Corpo mais denso. Final longo.
+
+—
+
+Amanhã abre.
+E quem está por aqui, entra antes.</p>
+                    </div>
+                    <div class="timeline-channel-sep"><span>Stories</span></div>
+                    <div class="timeline-stories">
+                        <div class="timeline-stories-label">Stories · Dia 5 — 4 stories</div>
+                        <div class="timeline-stories-grid">
+                            <div class="timeline-story-chip"><span class="timeline-story-num">1</span><span>Já começou.</span></div>
+                            <div class="timeline-story-chip"><span class="timeline-story-num">2</span><span>Voltaram.</span></div>
+                            <div class="timeline-story-chip"><span class="timeline-story-num">3</span><span>Lote pequeno. Não volta.</span></div>
+                            <div class="timeline-story-chip timeline-story-chip--action"><span class="timeline-story-num">4</span><span>Abre em breve. A lista entra antes.</span><span class="timeline-story-sticker">↗ Entrar na lista</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item r">
+                <div class="timeline-day">Dia 7</div>
+                <div class="timeline-title">Abertura e <em>urgência</em></div>
+                <div class="timeline-content">
+                    <div class="timeline-content-label">E-mail 4 + 4B</div>
+                    <ul><li>Abriu — link direto, lote pequeno, sem reposição</li><li>Últimas unidades — urgência limpa</li></ul>
+                    <div class="timeline-channel-sep"><span>WhatsApp</span></div>
+                    <div class="timeline-whatsapp">
+                        <div class="timeline-whatsapp-label">WhatsApp 4</div>
+                        <p>Oi, [NOME]
+
+Abriu.
+
+Sítio 3 Barras já está disponível.
+
+—
+
+Lote pequeno.
+Sem reposição.
+
+—
+
+Se fizer sentido pra você:
+
+[LINK]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://i.imgur.com/JnZi5eb.png" alt="Grãos torrados" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"Não é o que tem mais e-mails — é o e-mail certo, na pessoa certa."</p><p class="img-divider-meta">Próximo passo<br>Segmentar</p></div></div>
+
+<!-- ═══ PARTE 2 ═══ -->
+<section class="section" id="parte2">
+    <div class="wrap">
+        <span class="label r">Parte 2</span>
+        <h2 class="r">Segmentação <em>detalhada</em></h2>
+        <p class="prose r">Quatro perfis. Cada um recebe a mensagem certa.</p>
+        <div class="segment-grid">
+            <article class="segment-card r" style="--w:13%;"><header class="segment-header"><span class="segment-num">01</span><span class="segment-conv">5—8%</span></header><h3 class="segment-title">Cliente novo e <em>casual</em></h3><div class="segment-attrs"><div class="segment-attr-key">Quem é</div><div class="segment-attr-val">Nunca comprou de você</div><div class="segment-attr-key">Converte com</div><div class="segment-attr-val">História + garantia + facilidade</div></div><div class="segment-bar"><span class="segment-bar-label">Conv.</span><div class="segment-bar-track"><div class="segment-bar-fill"></div></div></div></article>
+            <article class="segment-card r" style="--w:35%;"><header class="segment-header"><span class="segment-num">02</span><span class="segment-conv">15—20%</span></header><h3 class="segment-title">Cliente novo <em>café-nerd</em></h3><div class="segment-attrs"><div class="segment-attr-key">Quem é</div><div class="segment-attr-val">Pergunta sobre SCA e altitude</div><div class="segment-attr-key">Converte com</div><div class="segment-attr-val">Ficha técnica + diferencial</div></div><div class="segment-bar"><span class="segment-bar-label">Conv.</span><div class="segment-bar-track"><div class="segment-bar-fill"></div></div></div></article>
+            <article class="segment-card r" style="--w:60%;"><header class="segment-header"><span class="segment-num">03</span><span class="segment-conv">20—30%</span></header><h3 class="segment-title">Cliente <em>antigo</em></h3><div class="segment-attrs"><div class="segment-attr-key">Quem é</div><div class="segment-attr-val">Já comprou antes</div><div class="segment-attr-key">Converte com</div><div class="segment-attr-val">Exclusividade + acesso antecipado</div></div><div class="segment-bar"><span class="segment-bar-label">Conv.</span><div class="segment-bar-track"><div class="segment-bar-fill"></div></div></div></article>
+            <article class="segment-card r" style="--w:25%;"><header class="segment-header"><span class="segment-num">04</span><span class="segment-conv">10—15%</span></header><h3 class="segment-title">Comprador de <em>presente</em></h3><div class="segment-attrs"><div class="segment-attr-key">Quem é</div><div class="segment-attr-val">Compra para dar de presente</div><div class="segment-attr-key">Converte com</div><div class="segment-attr-val">Embalagem + história do produtor</div></div><div class="segment-bar"><span class="segment-bar-label">Conv.</span><div class="segment-bar-track"><div class="segment-bar-fill"></div></div></div></article>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://i.imgur.com/QNtCbmv.jpeg" alt="Preparo artesanal" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"Você não está vendendo um café. Está abrindo uma porta."</p><p class="img-divider-meta">Próximo passo<br>Escrever</p></div></div>
+
+<!-- ═══ PARTE 3 — E-mails ═══ -->
+<section class="section section-light" id="parte3">
+    <div class="wrap">
+        <span class="label r">Parte 3</span>
+        <h2 class="r">E-mails prontos <em>para copiar</em></h2>
+        <p class="prose r">Substitua [NOME], [SEU NOME], [LINK] e [PREENCHER]. Clique em "Copiar" para copiar o corpo do e-mail.</p>
+
+        <h3 class="r">E-mail 1A — Curiosidade</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--new">Cliente novo casual</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">Nem todo café é igual</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Você provavelmente já comprou café especial antes.</p>
+                <p>Mas existe uma diferença que quase ninguém percebe.</p>
+                <p>Entre um café que está na prateleira<br>e um café que foi encontrado.</p>
+                <p>A maioria segue o caminho simples.</p>
+                <p>Escolhe de uma lista. Compra. Segue o fluxo.</p>
+                <p>Funciona.</p>
+                <p>Mas não é assim que os melhores cafés aparecem.</p>
+                <p>Georgia percorre o Brasil atrás deles.</p>
+                <p>Leilões em Minas. Conversas com produtores. Mesas de prova que começam cedo e terminam tarde.</p>
+                <p>A maior parte é boa.</p>
+                <p>Alguns, esquecíveis.</p>
+                <p>E, de vez em quando, aparece um que muda tudo.</p>
+                <p>Esse não veio de catálogo.</p>
+                <p>Anos atrás, no fim de um leilão em Minas, um produtor se aproximou.</p>
+                <p>Colocou uma saca nas mãos dela.</p>
+                <p>Sem cobrar.</p>
+                <p>—</p>
+                <p>Nos próximos dias, a gente te conta o resto.</p>
+                <p>E, se fizer sentido pra você,<br>você entra primeiro quando abrir.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 1B — Credibilidade</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--nerd">Cliente café-nerd</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">87 pontos SCA · 1.050 m · Simonésia</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Se você presta atenção nos detalhes, isso aqui importa.</p>
+                <p>Sítio 3 Barras<br>Simonésia — Matas de Minas</p>
+                <p>Um lote pequeno que encontramos este ano.</p>
+                <p><strong>Dados técnicos:</strong><br>Altitude: 1.050 m<br>Pontuação SCA: 87 pontos<br>Produtor: Horácio Moura<br>Processamento: [PREENCHER]<br>Colheita: [PREENCHER]</p>
+                <p>Mas o número sozinho não diz tudo.</p>
+                <p>O que interessa é como isso se traduz na xícara.</p>
+                <p>Nos próximos dias, a gente te manda a ficha completa:</p>
+                <p>curva de torra, perfil sensorial<br>e como esse lote se posiciona dentro da região.</p>
+                <p>—</p>
+                <p>Quem acompanha essa sequência recebe primeiro.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 1C — Privilégio</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--old">Cliente antigo</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">Você já sabe como é</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Você já conhece o nosso café.</p>
+                <p>Então sabe:<br>quando a gente escolhe,<br>tem um motivo.</p>
+                <p>Esse aqui é um deles.</p>
+                <p>Sítio 3 Barras<br>Simonésia — Matas de Minas<br>1.050 metros · 87 pontos SCA</p>
+                <p>O Horácio guarda esse lote pra gente todos os anos.</p>
+                <p>Esse é o desse ano.</p>
+                <p>—</p>
+                <p>Clientes antigos entram primeiro.</p>
+                <p>A gente libera o acesso antes.</p>
+                <p>—</p>
+                <p>Nos próximos dias, você vai entender por quê.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 2 — Origem</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--all">Todos os segmentos</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">A primeira vez foi de graça</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Tem uma coisa sobre o Sítio 3 Barras que quase ninguém sabe.</p>
+                <p>A primeira vez que provamos esse café,<br>foi de graça.</p>
+                <p>Num daqueles dias longos em Minas,<br>provando dezenas de lotes,<br>um produtor se aproximou da Georgia.</p>
+                <p>Uma saca debaixo do braço.</p>
+                <p><em>"Leva. Prova em casa.<br>Se gostar, a gente conversa."</em></p>
+                <p>Não era venda.</p>
+                <p>Não era negociação.</p>
+                <p>Era confiança.</p>
+                <p>E ele sabia o que tinha em mãos.</p>
+                <p>Georgia provou.</p>
+                <p>Entrou na curadoria no mesmo ano.</p>
+                <p>Desde então,<br>a cada colheita,<br>o Horácio separa um lote pra gente.</p>
+                <p>Esse é o desse ano.</p>
+                <p>—</p>
+                <p>Como sempre,<br>a lista abre primeiro.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 3 — Prova + desejo</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--all">Todos os segmentos</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">143 pessoas provaram antes</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Antes de abrir,<br>a gente enviou esse café para alguns clientes.</p>
+                <p>143 pessoas.</p>
+                <p>A maioria voltou.</p>
+                <p>—</p>
+                <p>"O melhor café que já tomei."<br>— [NOME]</p>
+                <p>"Comprei para presente. Pediram mais."<br>— [NOME]</p>
+                <p>"Começa no chocolate, termina leve."<br>— [NOME]</p>
+                <p>—</p>
+                <p>Esse é o tipo de café que não impressiona na pressa.</p>
+                <p>Ele cresce.</p>
+                <p>—</p>
+                <p><strong>Perfil:</strong></p>
+                <p>Chocolate, amendoim torrado, notas florais<br>Corpo encorpado e aveludado<br>Acidez suave<br>Finalização longa, doce, limpa</p>
+                <p>—</p>
+                <p>Amanhã, a gente abre.</p>
+                <p>Quem está aqui,<br>entra primeiro.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 4 — Abertura</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--all">Todos os segmentos</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">Abriu</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Abriu.</p>
+                <p>Sítio 3 Barras já está disponível.</p>
+                <p>—</p>
+                <p>Esse é o lote deste ano.</p>
+                <p>Pequeno, como sempre.</p>
+                <p>Sem reposição.</p>
+                <p>—</p>
+                <p>Quem acompanhou até aqui,<br>já está dentro.</p>
+                <p><a href="[LINK]">[LINK]</a></p>
+                <p>—</p>
+                <p>Os primeiros pedidos já começaram a sair.</p>
+                <p>E, quando acaba,<br>não volta.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 4B — Últimas unidades</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--all">Todos os segmentos</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">Está acabando</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Quase tudo já saiu.</p>
+                <p>Sítio 3 Barras está nas últimas unidades.</p>
+                <p>—</p>
+                <p>Esse é o tipo de café que não fica parado.</p>
+                <p>Quem já conhece,<br>não espera.</p>
+                <p>—</p>
+                <p>Se você estava pensando,<br>esse é o momento.</p>
+                <p><a href="[LINK]">[LINK]</a></p>
+                <p>—</p>
+                <p>Depois disso,<br>só na próxima colheita.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+
+        <h3 class="r">E-mail 5 — Pós</h3>
+        <div class="email-block r" data-copyable>
+            <div class="email-subject">
+                <span class="email-segment-badge email-segment-badge--all">Todos os segmentos</span>
+                <div class="email-subject-label">Assunto</div>
+                <div class="email-subject-text">Acabou</div>
+                <button class="copy-btn" onclick="copyEmail(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button>
+            </div>
+            <div class="email-body">
+                <p>Oi, [NOME],</p>
+                <p>Sítio 3 Barras esgotou.</p>
+                <p>—</p>
+                <p>Os últimos pedidos saíram rápido.</p>
+                <p>Agora, só na próxima colheita.</p>
+                <p>—</p>
+                <p>Se você conseguiu pegar,<br>presta atenção na primeira xícara.</p>
+                <p>Esse é um café que cresce.</p>
+                <p>—</p>
+                <p>Se não deu dessa vez,<br>fica por perto.</p>
+                <p>A lista abre antes.</p>
+                <p>E o próximo nem sempre avisa.</p>
+                <p>— [SEU NOME]</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?w=1600&q=80&auto=format&fit=crop" alt="Plantação" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"O e-mail explica. O WhatsApp confirma."</p><p class="img-divider-meta">Próximo passo<br>Conversar</p></div></div>
+
+<!-- ═══ PARTE 4 — WhatsApp ═══ -->
+<section class="section" id="parte4">
+    <div class="wrap">
+        <span class="label r">Parte 4</span>
+        <h2 class="r">Mensagens de <em>WhatsApp</em></h2>
+        <p class="prose r">Enviadas ~1h após cada e-mail. Clique em "Copiar" para usar direto.</p>
+        <div class="wa-grid">
+            <div class="wa-card r"><div class="wa-card-header"><span class="wa-card-day">Dia 1</span><span class="wa-card-stage">Awareness</span></div><p>Oi, [NOME]
+
+A gente acabou de enviar um e-mail diferente.
+
+Não é sobre um café qualquer.
+
+É sobre como alguns cafés são encontrados.
+
+A história da Georgia já está lá.
+
+Depois me conta o que achou.</p><button class="wa-copy-btn" onclick="copyWa(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button></div>
+            <div class="wa-card r"><div class="wa-card-header"><span class="wa-card-day">Dia 3</span><span class="wa-card-stage">Origem</span></div><p>Oi, [NOME]
+
+Saiu a continuação.
+
+A primeira vez que provamos o Sítio 3 Barras
+foi de graça.
+
+Literalmente.
+
+Está tudo no e-mail de hoje.
+
+—
+
+A lista começa a se formar agora.
+
+Quem acompanha,
+entra primeiro.</p><button class="wa-copy-btn" onclick="copyWa(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button></div>
+            <div class="wa-card r"><div class="wa-card-header"><span class="wa-card-day">Dia 5</span><span class="wa-card-stage">Consideração</span></div><p>Oi, [NOME]
+
+Antes de abrir,
+algumas pessoas já provaram esse café.
+
+A maioria voltou.
+
+—
+
+Chocolate, amendoim torrado, leve floral.
+Corpo mais denso. Final longo.
+
+—
+
+Amanhã abre.
+
+E quem está por aqui,
+entra antes.</p><button class="wa-copy-btn" onclick="copyWa(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button></div>
+            <div class="wa-card r"><div class="wa-card-header"><span class="wa-card-day">Dia 7</span><span class="wa-card-stage">Conversão</span></div><p>Oi, [NOME]
+
+Abriu.
+
+Sítio 3 Barras já está disponível.
+
+—
+
+Lote pequeno.
+Sem reposição.
+
+—
+
+Se fizer sentido pra você:
+
+[LINK]</p><button class="wa-copy-btn" onclick="copyWa(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button></div>
+            <div class="wa-card r"><div class="wa-card-header"><span class="wa-card-day">Dia 8</span><span class="wa-card-stage">Último aviso</span></div><p>Oi, [NOME]
+
+Está acabando.
+
+As últimas unidades do Sítio 3 Barras estão saindo.
+
+—
+
+Depois disso,
+só na próxima colheita.
+
+[LINK]</p><button class="wa-copy-btn" onclick="copyWa(this)"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copiar</button></div>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://images.unsplash.com/photo-1442975631115-c4f7b05b8a2c?w=1600&q=80&auto=format&fit=crop" alt="Latte art" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"Stories bons não explicam. Eles mostram."</p><p class="img-divider-meta">Próximo passo<br>Publicar</p></div></div>
+
+<!-- ═══ PARTE 5 — Stories ═══ -->
+<section class="section section-light" id="parte5">
+    <div class="wrap">
+        <span class="label r">Parte 5</span>
+        <h2 class="r">Sequência de <em>Stories</em></h2>
+        <p class="prose r">Tom premium, ritmo de lançamento. Nos stories de ação, use o sticker indicado.</p>
+        <div class="stories-days">
+            <div class="stories-day r">
+                <div class="stories-day-header"><span class="stories-day-label">Dia 1</span><span class="stories-day-stage">Sessão forte · 5 stories</span></div>
+                <div class="stories-grid">
+                    <div class="stories-card"><div class="stories-card-label">Story 1</div><p>Nem todo café é escolhido.</p><p>Alguns são encontrados.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 2</div><p>Nem todo processo é visível.</p><p>—</p><p>Viagens.<br>Provas.<br>Conversas.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 3</div><p>A maioria passa.</p><p>Alguns ficam.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 4</div><p>Esse ficou.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 5 · Ação</div><p>A história já começou.</p><p>A lista abre antes.</p><div class="stories-sticker">Entrar na lista</div></div>
+                </div>
+            </div>
+            <div class="stories-day r">
+                <div class="stories-day-header"><span class="stories-day-label">Dia 2</span><span class="stories-day-stage">Story simples</span></div>
+                <div class="stories-grid stories-grid-single"><div class="stories-card"><div class="stories-card-label">Story único</div><p>Um lançamento chegando.</p><p>Pequeno.</p><p>Não volta.</p><p>A lista já abriu.</p><div class="stories-sticker">Entrar</div></div></div>
+            </div>
+            <div class="stories-day r">
+                <div class="stories-day-header"><span class="stories-day-label">Dias 3 e 4</span><span class="stories-day-stage">Pausa estratégica</span></div>
+                <div class="stories-grid stories-grid-single"><div class="stories-card"><div class="stories-card-label">Sem stories</div><p>Pausa intencional.</p><p>O silêncio faz parte da construção de desejo.</p></div></div>
+            </div>
+            <div class="stories-day r">
+                <div class="stories-day-header"><span class="stories-day-label">Dia 5</span><span class="stories-day-stage">Sessão final · 4 stories</span></div>
+                <div class="stories-grid">
+                    <div class="stories-card"><div class="stories-card-label">Story 1</div><p>Já começou.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 2</div><p>Voltaram.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 3</div><p>Lote pequeno.</p><p>Não volta.</p></div>
+                    <div class="stories-card"><div class="stories-card-label">Story 4 · Ação</div><p>Abre em breve.</p><p>A lista entra antes.</p><div class="stories-sticker">Entrar na lista</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="img-divider" data-parallax><img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?w=1600&q=80&auto=format&fit=crop" alt="Grãos macro" loading="lazy"><div class="img-divider-caption"><p class="img-divider-quote">"O lançamento bom é o lançamento que você executa."</p><p class="img-divider-meta">Próximo passo<br>Lançar</p></div></div>
+
+<!-- ═══ CLOSING ═══ -->
+<div class="closing">
+    <div class="closing-emblem r">SCA 87 · 1.050m · Matas de Minas</div>
+    <h3 class="r">Bom lançamento.<br><em>O café merece.</em></h3>
+    <p class="r d1">Compartilhe os resultados.</p>
+    <a href="#top" class="closing-cta r d2">
+        <svg viewBox="0 0 24 24"><path d="M12 19V5m0 0l-7 7m7-7 7 7"/></svg>
+        Voltar ao topo
+    </a>
+</div>
+
+<footer class="foot">
+    <div class="foot-name">Sítio 3 Barras</div>
+    <div class="foot-sub">Simonésia · Matas de Minas · Desde 1.050 m</div>
+</footer>
+
+<button class="fab" id="fab" onclick="window.print()" aria-label="Salvar PDF">
+    <svg viewBox="0 0 24 24"><path d="M12 15V3m0 12l-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
